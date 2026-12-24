@@ -1,0 +1,25 @@
+# Configuração do caderno. O GitHub Pages lê este arquivo sozinho.
+# As outras páginas do portfólio não passam por aqui: são publicadas como estão.
+title: Evellyn Batista
+url: https://evellynbatista.com.br
+timezone: America/Sao_Paulo
+
+collections:
+  caderno:
+    output: true
+    permalink: /caderno/:name/
+
+defaults:
+  - scope: { path: "", type: caderno }
+    values: { layout: caderno-texto }
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true            # quebrou a linha no arquivo, quebra na página
+  auto_ids: false
+  # Não "corrige" a pontuação: aspas, reticências e hifens saem como foram escritos
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+  typographic_symbols: { hellip: "...", mdash: "---", ndash: "--", laquo: "<<", raquo: ">>", laquo_space: "<< ", raquo_space: " >>" }
+
+exclude: [COMO-PUBLICAR.md]

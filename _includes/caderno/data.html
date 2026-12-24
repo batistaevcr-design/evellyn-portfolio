@@ -1,0 +1,1 @@
+{% if include.data %}{% assign meses = "janeiro,fevereiro,março,abril,maio,junho,julho,agosto,setembro,outubro,novembro,dezembro" | split: "," %}{% assign m = include.data | date: "%-m" | minus: 1 %}<time datetime="{{ include.data | date: '%Y-%m-%d' }}">{{ include.data | date: "%-d" }} de {{ meses[m] }} de {{ include.data | date: "%Y" }}</time>{% endif %}

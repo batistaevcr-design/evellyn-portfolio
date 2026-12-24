@@ -1,0 +1,140 @@
+/* Caderno: mesmas cores, títulos e quadriculado do portfólio, com a caneta roxa por cima. */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --fundo:#FAFAF8; --tinta:#17161A; --tinta-media:rgba(23,22,26,.76); --cinza:rgba(23,22,26,.64); --risco:rgba(23,22,26,.12);
+  --azul:#2B4AE8; --caneta:#6B3FA0; --degrade:linear-gradient(135deg,#2B4AE8 0%,#6B3FA0 100%);
+  --quadriculado:linear-gradient(rgba(107,63,160,.06) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(107,63,160,.06) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(160deg,#F5F0FF 0%,#E8EEFF 55%,#F5F0FF 100%);
+  --titulo:"Cormorant Garamond",Georgia,serif;
+  --leitura:"EB Garamond",Georgia,serif;
+  --mao:"Reenie Beanie","Segoe Print",cursive;
+  --apoio:"Instrument Sans",system-ui,sans-serif;
+  --lado:clamp(1.35rem,5vw,4.5rem);
+  --traco:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8C48 3 96 9 148 5s98 4 150-1' fill='none' stroke='%236B3FA0' stroke-width='2' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
+}
+html{color-scheme:light;background:var(--fundo);-webkit-text-size-adjust:100%;scroll-padding-top:2rem}
+body{min-height:100vh;background:var(--fundo);color:var(--tinta);font-family:var(--leitura);font-size:1.3rem;line-height:1.65;overflow-wrap:break-word;overflow-x:clip}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--caneta);outline-offset:6px;border-radius:2px}
+[tabindex="-1"]:focus{outline:none}
+ol{list-style:none}
+img{max-width:100%;height:auto}
+::selection{background:var(--caneta);color:#fff}
+
+.pular{position:absolute;left:1rem;top:-5rem;z-index:2;padding:.7rem 1rem;background:var(--tinta);color:var(--fundo);font:500 1rem var(--apoio)}
+.pular:focus{top:1rem}
+
+.topo,.rodape{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding:1.5rem var(--lado);font:400 .95rem/1.4 var(--apoio);color:var(--cinza)}
+.topo a,.rodape a{display:inline-block;padding:.65rem 0;text-underline-offset:.3em;text-decoration-color:rgba(23,22,26,.3)}
+.topo a:hover,.rodape a:hover{color:var(--azul);text-decoration-color:currentColor}
+.topo .marca{font:600 1.4rem/1.2 var(--titulo);color:var(--tinta);text-decoration:none}
+.topo{border-bottom:1px solid var(--risco);padding-block:1rem}
+.topo .marca span{background:var(--degrade);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rodape{border-top:3px solid;border-image:var(--degrade) 1}
+
+.ficha{display:flex;flex-wrap:wrap;gap:.1rem 1.4rem;font:400 .95rem/1.6 var(--apoio);color:var(--cinza)}
+
+.desenho{display:block;width:5rem;height:5rem;overflow:visible;fill:none;stroke:var(--cinza);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.desenho .ponteiros{stroke:var(--tinta);stroke-width:2}
+.balanco{width:6.75rem;height:auto;stroke:var(--tinta);stroke-width:1.05}
+:is(.rosto,.fecho) .balanco{width:11rem;height:auto;stroke-width:.95}
+
+/* ---------- Índice ---------- */
+.abertura{padding:clamp(1.5rem,5vh,4rem) var(--lado) clamp(4rem,9vw,8rem)}
+.abertura h1{font-weight:400}
+.impresso{display:block;max-width:12.5ch;font:700 clamp(3.1rem,9.4vw,8.5rem)/.9 var(--titulo);letter-spacing:-.025em}
+.mao{display:block;font-family:var(--mao);color:var(--caneta);line-height:.95;letter-spacing:.005em}
+.abertura .mao{width:fit-content;max-width:26ch;margin:clamp(1.2rem,2vw,1.5rem) 0 0 clamp(0rem,34vw,40rem);font-size:clamp(2.3rem,4.7vw,4rem);transform:rotate(-2.5deg);transform-origin:left}
+.riscado,.rabisco u{text-decoration:none;background:var(--traco) 0 100%/100% .28em no-repeat;padding-bottom:.08em}
+.apresentacao{max-width:35rem;margin:clamp(3rem,7vw,6rem) 0 0 clamp(0rem,34vw,40rem);color:var(--tinta-media)}
+.apresentacao p+p{margin-top:1.05em}
+.apresentacao p:first-child{font-size:1.65rem;line-height:1.4;color:var(--tinta)}
+
+/* A lista fica em outra folha, separada por um picote de ingresso */
+.arquivo{position:relative;background:var(--quadriculado);padding:clamp(3rem,6vw,5.5rem) 0 clamp(3rem,6vw,5rem)}
+.arquivo::before,.arquivo::after{content:"";position:absolute;left:0;right:0;height:10px;background:radial-gradient(circle at 11px 5px,var(--fundo) 4.5px,transparent 5px) 0 0/22px 10px repeat-x}
+.arquivo::before{top:-5px}.arquivo::after{display:none}
+.arquivo a{display:grid;grid-template-columns:6.75rem minmax(0,1fr) 9.5rem;gap:clamp(1.5rem,4vw,4rem);align-items:start;padding:clamp(1.75rem,3.5vw,3rem) var(--lado);text-decoration:none}
+.entrada{display:block}
+.titulo{font:700 clamp(2.5rem,5.8vw,5.25rem)/.95 var(--titulo);letter-spacing:-.02em;background:var(--traco) 0 100%/0 .18em no-repeat;padding-bottom:.08em;transition:background-size .45s ease}
+.arquivo a:hover .titulo,.arquivo a:focus-visible .titulo{background-size:100% .18em}
+.resumo{display:block;max-width:34rem;margin-top:.9rem;color:var(--tinta-media);line-height:1.5}
+.arquivo .ficha{display:block;padding-top:.6rem}
+.arquivo .ficha>span{display:block}
+
+/* ---------- Leitura ---------- */
+article,.trilha,.vizinhos{max-width:calc(37rem + 2*var(--lado));margin-inline:auto;padding-inline:var(--lado)}
+.rosto{padding:clamp(2rem,7vh,5rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.rosto h1{margin-top:2.25rem;font:700 clamp(3.2rem,8.5vw,6rem)/.92 var(--titulo);letter-spacing:-.025em;text-wrap:balance}
+@media(min-width:900px){.rosto h1{margin-right:-9rem}}
+.subtitulo{margin-top:1.5rem;font-size:1.45rem;font-style:italic;line-height:1.4;color:var(--tinta-media)}
+.rosto .ficha{margin-top:1.6rem}
+.marcapagina{margin-top:1.2rem;font:400 1rem var(--apoio);color:var(--caneta)}
+.marcapagina a{display:inline-block;padding:.5rem 0;text-underline-offset:.3em}
+.capa{display:block;width:100%;margin-bottom:3.5rem}
+
+.texto>*+*{margin-top:1.05em}
+.texto h2{margin-top:2.2em;font:600 2.1rem/1.15 var(--titulo)}
+.texto a{color:var(--azul);text-underline-offset:.2em;text-decoration-thickness:1px}
+.texto strong{font-weight:600}
+.texto img{display:block;margin-block:2.5rem}
+.texto figure{margin-block:2.5rem}
+.texto figcaption{margin-top:.6rem;font:400 .95rem/1.5 var(--apoio);color:var(--cinza)}
+.texto blockquote{margin-block:2.2rem;font-size:1.6rem;line-height:1.4}
+.texto .epigrafe{margin:0 0 3rem auto;max-width:24rem;font-size:1.2rem;font-style:italic;color:var(--cinza)}
+
+/* Música rabiscada na página */
+.texto .rabisco{width:fit-content;max-width:100%;margin-block:2.6rem;font:400 min(7vw,2.7rem)/1.05 var(--mao);color:var(--caneta);transform:rotate(-2deg);transform-origin:left}
+.texto .rabisco:nth-of-type(even){margin-left:auto;transform:rotate(1.5deg);transform-origin:right}
+.rabisco em{font-style:normal}
+@media(min-width:900px){
+  .texto .rabisco:nth-of-type(odd){margin-left:-4.5rem}
+  .texto .rabisco:nth-of-type(even){margin-right:-6rem}
+}
+
+.pausa{height:3.5rem;display:grid;place-items:center}
+.texto>.pausa,.texto>.pausa+*{margin-top:1.6rem}
+.pausa span{width:.62rem;height:.62rem;background:#D9893F;transform:rotate(45deg);font-size:0}
+
+.fecho{margin-top:3.5rem}
+
+.trilha{margin-top:5rem}
+.trilha h2{font:400 2.1rem/1 var(--mao);color:var(--caneta);transform:rotate(-1deg);transform-origin:left}
+/* Players: a tela bloqueada do celular, desenhada a caneta no canto da página */
+.players{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2rem 1.75rem;margin-top:1.75rem}
+@media(min-width:900px){.players:has(.player+.player){margin-inline:-4rem}}
+.player{--torto:-.8deg;display:flex;flex-direction:column;max-width:24rem;font-family:var(--apoio);text-decoration:none}
+.player:nth-child(even){--torto:.9deg}
+.player img{display:block;width:88%;margin:0 auto .9rem;aspect-ratio:1;object-fit:cover}
+.painel{position:relative;display:block;padding:1.3rem 1.5rem 1.4rem;background:var(--quadriculado);color:var(--caneta);font-family:var(--mao);text-align:center;line-height:1;transform:rotate(var(--torto))}
+.painel,.painel::after{border:2px solid var(--caneta);border-radius:2.2rem 1.5rem 2.6rem 1.7rem/1.6rem 2.5rem 1.5rem 2.3rem}
+.painel::after{content:"";position:absolute;inset:-4px -3px -3px -5px;border-width:1px;border-radius:1.6rem 2.4rem 1.8rem 2.5rem/2.3rem 1.6rem 2.4rem 1.5rem;opacity:.55;transform:rotate(.5deg);pointer-events:none}
+.painel strong{display:block;padding-inline:2rem;font-size:2.2rem;font-weight:400}
+.artista{display:block;margin-top:.15rem;font-size:1.6rem;color:var(--tinta-media)}
+.painel svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.ondas{position:absolute;top:1.35rem;right:1.4rem;width:1.75rem;stroke-width:1.6}
+.tempo{display:flex;align-items:center;gap:.7rem;margin-top:.75rem;min-height:1.4rem;font-size:1.45rem}
+.barra{flex:1;height:.8rem;border:1.5px solid;border-radius:.7rem .4rem .8rem .5rem/.5rem .8rem .4rem .7rem;overflow:hidden}
+.barra span{display:block;height:100%;border-right:1.5px solid;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='12'%3E%3Cpath d='M-2 11L4 1L5 11L11 1L12 11L18 1' fill='none' stroke='%236B3FA0' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E") 0 50%/14px 100%}
+.botoes{display:block;width:11.5rem;margin:.9rem auto 0;stroke-width:1.9}
+.botoes .risco{stroke-width:1.1;opacity:.6}
+.ouvir{align-self:center;margin-top:.5rem;padding:.4rem 0;font-size:.95rem;color:var(--cinza);text-decoration:underline;text-decoration-color:rgba(23,22,26,.3);text-underline-offset:.3em}
+.player:hover .ouvir{color:var(--azul);text-decoration-color:currentColor}
+
+.vizinhos{display:grid;gap:1.5rem;margin-top:5.5rem;margin-bottom:4rem}
+.vizinhos a{display:block;font:600 1.9rem/1.1 var(--titulo);text-decoration:none}
+.vizinhos a:hover{color:var(--caneta)}
+.vizinhos span{display:block;margin-bottom:.35rem;font:400 .95rem var(--apoio);color:var(--cinza)}
+.vizinhos .prox{text-align:right}
+
+@media(max-width:760px){
+  body{font-size:1.22rem}
+  .arquivo a{grid-template-columns:3.5rem minmax(0,1fr);gap:0 1.25rem}
+  .arquivo .desenho{width:3.25rem;height:3.25rem;stroke-width:2}
+  .arquivo .balanco{width:4rem;height:auto;margin-left:-.35rem;stroke-width:1.2}
+  .arquivo .ficha{grid-column:2;display:flex}
+  .apresentacao p:first-child{font-size:1.45rem}
+  .abertura .mao{margin-left:.25rem;max-width:20ch}
+  .apresentacao{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{body,.arquivo{background:#fff;color:#000}.topo,.rodape,.vizinhos,.marcapagina{display:none}}

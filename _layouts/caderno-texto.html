@@ -1,0 +1,56 @@
+{% include caderno/cabeca.html %}
+<body class="leitura">
+<a class="pular" href="#texto">Ir para o texto</a>
+<header class="topo"><a class="marca" href="/">Evellyn <span>Batista</span></a><a href="/caderno/">Todos os textos</a></header>
+<main>
+<article>
+  <header class="rosto">
+    {% if page.desenho %}{% capture d %}caderno/{{ page.desenho }}-inicio.svg{% endcapture %}{% include {{ d }} %}{% endif %}
+    <h1>{{ page.titulo | escape }}</h1>
+    {% if page.subtitulo %}<p class="subtitulo">{{ page.subtitulo | escape }}</p>{% endif %}
+    <p class="ficha"><span>{{ page.categoria }}</span>{% if page.data %}<span>{% include caderno/data.html data=page.data %}</span>{% endif %}<span>{% include caderno/minutos.html texto=page %}</span></p>
+    <p class="marcapagina" hidden><a href="#texto">Continuar de onde você parou</a></p>
+  </header>
+  {% if page.capa %}<img class="capa" src="/caderno/imagens/{{ page.capa }}" alt="{{ page.capa_alt | escape }}">{% endif %}
+  <div class="texto" id="texto">
+{{ content | replace: '<p>🔸</p>', '<div class="pausa" role="separator"><span>🔸</span></div>' }}
+  </div>
+  {% if page.desenho %}{% capture d %}caderno/{{ page.desenho }}-fim.svg{% endcapture %}<div class="fecho">{% include {{ d }} %}</div>{% endif %}
+</article>
+
+{% if page.trilha %}
+<aside class="trilha" aria-labelledby="trilha">
+  <h2 id="trilha">O que estava tocando enquanto eu escrevia</h2>
+  <div class="players">
+  {% for musica in page.trilha %}{% include caderno/player.html m=musica %}{% endfor %}
+  </div>
+</aside>
+{% endif %}
+
+{% assign textos = site.caderno | sort: "ordem" %}{% assign anterior = nil %}{% assign proximo = nil %}{% assign achou = false %}{% for t in textos %}{% if t.url == page.url %}{% assign achou = true %}{% elsif achou == false %}{% assign anterior = t %}{% elsif proximo == nil %}{% assign proximo = t %}{% endif %}{% endfor %}
+<nav class="vizinhos" aria-label="Outros textos">
+  {% if anterior %}<a href="{{ anterior.url }}"><span>Texto anterior</span>{{ anterior.titulo | escape }}</a>{% endif %}
+  {% if proximo %}<a class="prox" href="{{ proximo.url }}"><span>Próximo texto</span>{{ proximo.titulo | escape }}</a>{% endif %}
+</nav>
+</main>
+{% include caderno/rodape.html %}
+<script>
+// Marca-página: guarda, só neste navegador, o parágrafo em que a leitura parou
+(function(){
+  var ps=document.querySelectorAll('.texto > *'), aviso=document.querySelector('.marcapagina'), chave='caderno:'+location.pathname, salvo=0, espera;
+  try{ salvo=+localStorage.getItem(chave)||0 }catch(e){}
+  if(salvo>8 && salvo<ps.length-8){
+    aviso.hidden=false;
+    aviso.firstChild.addEventListener('click',function(e){ e.preventDefault(); var p=ps[salvo]; p.scrollIntoView({block:'start'}); p.tabIndex=-1; p.focus({preventScroll:true}) });
+  }
+  addEventListener('scroll',function(){
+    clearTimeout(espera);
+    espera=setTimeout(function(){
+      var i=0; while(i<ps.length-1 && ps[i].getBoundingClientRect().bottom<90) i++;
+      if(i>8) try{ localStorage.setItem(chave,i) }catch(e){}
+    },250);
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

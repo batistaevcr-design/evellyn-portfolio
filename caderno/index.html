@@ -1,0 +1,38 @@
+---
+titulo: Não sei escrever títulos pra histórias...
+descricao: "...e meus finais são péssimos, mas sigo insistindo."
+---
+{% include caderno/cabeca.html %}
+<body class="indice">
+<a class="pular" href="#textos">Ir para os textos</a>
+<header class="topo"><a class="marca" href="/">Evellyn <span>Batista</span></a></header>
+<main>
+  <section class="abertura">
+    <h1><span class="impresso">Não sei escrever títulos pra histórias...</span>
+    <span class="mao">...e meus finais são <span class="riscado">péssimos</span>, mas sigo insistindo.</span></h1>
+    <div class="apresentacao">
+      <p>Algumas coisas vieram de conversas que não aconteceram, outras de coisas que ouvi, senti, pensei demais ou simplesmente não consegui esquecer.</p>
+      <p>Às vezes escrevo sobre coisas que aconteceram. Às vezes sobre coisas que poderiam ter acontecido. Tem dias em que começo com uma ideia muito específica e termino falando sobre outra completamente diferente.</p>
+      <p>Não tenho uma frequência, uma linha editorial ou qualquer pretensão de chegar a alguma conclusão definitiva. Gosto de observar, fazer associações, guardar frases e tentar entender por que algumas coisas continuam voltando.</p>
+      <p>Então, acho que é isso. Um lugar para deixar algumas dessas coisas.</p>
+    </div>
+  </section>
+
+  <section class="arquivo" id="textos" aria-label="Textos">
+    <ol>
+    {% assign textos = site.caderno | sort: "ordem" %}{% for t in textos %}
+      <li><a href="{{ t.url }}">
+        <span class="marcador">{% if t.desenho %}{% capture d %}caderno/{{ t.desenho }}-inicio.svg{% endcapture %}{% include {{ d }} %}{% endif %}</span>
+        <span class="entrada">
+          <span class="titulo">{{ t.titulo | escape }}</span>
+          {% assign r = t.resumo | default: t.subtitulo %}{% if r %}<span class="resumo">{{ r | escape }}</span>{% endif %}
+        </span>
+        <span class="ficha"><span>{{ t.categoria }}</span>{% if t.data %}<span>{% include caderno/data.html data=t.data %}</span>{% endif %}<span>{% include caderno/minutos.html texto=t %}</span></span>
+      </a></li>
+    {% endfor %}
+    </ol>
+  </section>
+</main>
+{% include caderno/rodape.html %}
+</body>
+</html>
