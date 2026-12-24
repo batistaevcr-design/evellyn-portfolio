@@ -4,9 +4,12 @@ categoria: Conto
 ordem: 1
 resumo: O trem estava atrasado havia onze minutos quando eu o vi.
 desenho: relogio
+separador: relogio-mini
 ---
 
 O trem estava atrasado havia onze minutos quando eu o vi.
+
+{% include caderno/rabisco.html nome="trem" %}
 
 Eu sei porque olhei para o painel quatro vezes, para o celular outras seis e para o relógio da estação pelo menos duas, como se algum dos três fosse sentir vergonha da própria incompetência e resolver colaborar. Não resolveu. O trem continuou atrasado, o painel continuou piscando e eu continuei sendo uma pessoa que chega cedo demais aos lugares e depois se irrita por ter chegado cedo demais.
 
@@ -116,6 +119,8 @@ A lista chegou à viagem antes que ele percebesse que estava sorrindo.
 
 Foi buscar água na cozinha e, quando voltou, o corredor do apartamento estava maior.
 
+{% include caderno/rabisco.html nome="porta" %}
+
 Não muito. Talvez dois metros a mais, talvez três. O suficiente para que a porta do quarto parecesse distante demais e a luz da cozinha não alcançasse o fim do caminho.
 
 Ele parou.
@@ -160,6 +165,8 @@ Na outra semana, desceu no andar errado de um prédio onde já trabalhava havia 
 
 Era um depósito.
 
+{% include caderno/rabisco.html nome="elevador" %}
+
 Voltou para o elevador. Apertou o botão do andar. A porta abriu novamente para o mesmo corredor.
 
 Na terceira tentativa, encontrou a sala.
@@ -187,6 +194,8 @@ A vida já era suficientemente difícil sem precisar suspeitar da arquitetura.
 🔸
 
 A minha primeira experiência foi menos impressionante.
+
+{% include caderno/rabisco.html nome="luva" %}
 
 Eu estava no ônibus, voltando para casa, quando vi uma mulher sentada duas fileiras à frente deixar cair uma luva vermelha. Ela não percebeu. Eu pensei em avisá-la, mas o ônibus freou, alguém esbarrou em mim e, quando olhei de novo, a luva estava no colo dela.
 
@@ -231,6 +240,8 @@ Foi assim que chegamos aos nossos respectivos absurdos, cada um no seu canto, se
 Conheci ele numa noite em que eu tinha saído de casa sem grandes expectativas, o que geralmente era quando as coisas mais interessantes aconteciam.
 
 O lugar estava cheio, a música alta o suficiente para tornar qualquer conversa uma atividade física e as luzes faziam todo mundo parecer ligeiramente pior ou ligeiramente mais bonito do que era. Eu estava distraída, observando as pessoas ao redor, quando vi a camiseta dele.
+
+{% include caderno/rabisco.html nome="camiseta" %}
 
 Conhecia aquela banda. Gostava o suficiente para reparar, no meio de um lugar cheio, em alguém usando uma camiseta com o nome estampado no peito.
 
@@ -302,6 +313,8 @@ Não era uma história de amor ainda. Nem sequer era uma história. Era só um c
 
 Até que nos encontramos de novo.
 
+{% include caderno/rabisco.html nome="ingresso" %}
+
 Foi em um show.
 
 Não sei dizer se ele me viu primeiro ou se fui eu que reconheci o rosto dele no meio da multidão. Lembro da surpresa de encontrar alguém que você não esperava ver e, por alguns segundos, não saber se deve sorrir, acenar ou fingir que está muito ocupada existindo.
@@ -316,6 +329,8 @@ Talvez porque já tivéssemos uma referência em comum. Talvez porque, depois de
 
 Sei que, depois daquela noite, começamos a nos falar quase todos os dias.
 
+{% include caderno/rabisco.html nome="celular" %}
+
 Primeiro, mensagens sobre coisas que tínhamos comentado. Depois, fotografias de situações ridículas. Alguma coisa sobre capivaras, histórias que vivíamos nas madrugadas com amigos.. Uma placa com um erro de português. Uma pessoa no metrô usando uma roupa que parecia ter sido escolhida por uma aposta.
 
 Ele me mandava fotos de coisas que, segundo ele, eu precisava ver para continuar acreditando na humanidade.
@@ -325,6 +340,8 @@ Eu respondia que a humanidade não tinha a menor obrigação de me convencer de 
 Ele gostava de me provocar quando eu ficava muito séria. Eu gostava de fazê-lo se arrepender de ter começado a me provocar.
 
 Descobri que ele gostava de caminhar sem destino, mas odiava não saber como voltar, por isso, conhecia todas as saídas, linhas de metrô e paradas de ônibus. Que tinha livros em casa, mas nunca os lia. Que ficava irritado quando alguém falava durante um filme no cinema, e, mesmo assim, comentava cada cena quando estava comigo.
+
+{% include caderno/rabisco.html nome="livro" %}
 
 Ele descobriu que eu tinha mania de guardar coisas que talvez fossem úteis algum dia. e que eu tinha inúmeros livros que não serviam apenas de decoração. que eu sempre dizia que estava com fome e realmente estava, e se surpreendia com a quantidade de arroz no meu prato. Que, quando ficava nervosa, eu começava a rir e fazer piada.
 
@@ -430,6 +447,8 @@ Ele estava sentado no chão, encostado no sofá, com o celular na mão. Eu estav
 
 "Tem comida."
 
+{% include caderno/rabisco.html nome="pimenta" %}
+
 "Tem três ingredientes e uma quantidade preocupante de pimenta."
 
 "Você está descrevendo um jantar."
@@ -503,6 +522,8 @@ Tentei convencê-lo de que devia haver uma explicação. Um problema administrat
 Só que, naquela semana, o relógio da minha cozinha parou às 18h42.
 
 Eu só percebi porque estava esperando uma ligação. Olhei para o relógio, olhei para o celular e vi que eram 18h47. O relógio continuava marcando 18h42.
+
+{% include caderno/rabisco.html nome="pilha" %}
 
 Tirei a pilha, coloquei de volta, acertei a hora e fui fazer outra coisa.
 
@@ -610,6 +631,8 @@ Eu percebia que ele não tinha fechado por inteiro.
 
 Não era uma fórmula. Não funcionava sempre. Não sabíamos se aquelas coisas tinham alguma relação entre si ou se estávamos fazendo o que qualquer pessoa faria quando encontrasse alguém disposto a acreditar no seu absurdo: construindo uma teoria grande o suficiente para caber tudo dentro.
 
+{% include caderno/rabisco.html nome="planta" %}
+
 Mas, naquele dia, quando ele abriu a porta pela terceira vez e o corredor apareceu de novo, eu percebi que a planta perto da janela estava do outro lado.
 
 Era uma diferença minúscula. Uma folha amarelada, dobrada para dentro.
@@ -712,6 +735,8 @@ Não porque isso as tornasse especiais. Mas porque, dali em diante, nenhuma dela
 
 Durante algum tempo, aquilo nos aproximou.
 
+{% include caderno/rabisco.html nome="mapa" %}
+
 Passamos a registrar os acontecimentos juntos. Eu anotava os detalhes que ele não percebia. Ele me mostrava os pontos em que os caminhos pareciam se repetir. Fazíamos mapas, comparávamos horários, voltávamos a lugares onde alguma coisa estranha havia acontecido.
 
 A maior parte das vezes, não acontecia nada.
@@ -785,6 +810,8 @@ Bastava que a gente acreditasse nela.
 🔸
 
 A conversa sobre morar juntos aconteceu numa noite de chuva.
+
+{% include caderno/rabisco.html nome="pizza" %}
 
 Estávamos deitados na cama dele, dividindo uma pizza que tinha esfriado antes de chegar. Eu falava de um apartamento que tinha visto na internet, com uma varanda pequena e uma cozinha que parecia grande o suficiente para duas pessoas. Não estava propondo nada formal. Só imaginando.
 
@@ -924,6 +951,8 @@ Não fui madura. Chorei, tive raiva dele, tive raiva de mim, da teoria, do unive
 
 Ele também chorou.
 
+{% include caderno/rabisco.html nome="caixa" %}
+
 Ficamos sentados no chão da sala, cercados por algumas caixas com coisas que tinham ficado na casa um do outro. Era uma cena bastante patética. Se alguém tivesse aparecido com uma prancheta, provavelmente teria encontrado material suficiente para um estudo sobre a incapacidade humana de lidar com os próprios sentimentos.
 
 Eu ainda queria que ele ficasse. Queria dizer que poderíamos tentar de outro jeito, que ele não precisava me proteger de tudo e que eu não precisava salvá-lo de nada. Que a gente podia parar de procurar explicações e simplesmente continuar, pelo menos até descobrir como fazer melhor.
@@ -965,6 +994,8 @@ A gente não desapareceu da vida um do outro.
 Não houve um bloqueio, uma briga definitiva ou uma lista de coisas que nunca mais poderíamos fazer. Continuamos a conversar, primeiro por motivos práticos, depois porque era estranho deixar de compartilhar uma coisa engraçada com alguém que entenderia a graça.
 
 Ele me mandava fotografias de objetos que pareciam deslocados. Eu respondia com observações que ele dizia serem inúteis, mas continuava lendo.
+
+{% include caderno/rabisco.html nome="cafe" %}
 
 Às vezes, tomávamos café.
 
@@ -1009,6 +1040,8 @@ Foi assim que o ajudei a entender o que acontecia numa noite em que ele quase pe
 Ele tinha sido chamado para uma conversa que poderia mudar o rumo do trabalho. Não era uma garantia de nada, mas era uma chance que queria muito. Passou a semana se preparando, revisou os documentos, confirmou o horário, planejou o trajeto.
 
 Na manhã da reunião, o caminho começou a se repetir.
+
+{% include caderno/rabisco.html nome="semaforo" %}
 
 Ele entrou numa rua, chegou a um cruzamento, virou à esquerda e voltou ao mesmo cruzamento. Na terceira vez, percebeu que uma banca de jornal tinha mudado de lugar. Na quarta, que o semáforo estava verde para todos os lados.
 
@@ -1182,6 +1215,8 @@ Ele ficou em silêncio.
 
 "É isso."
 
+{% include caderno/rabisco.html nome="janela" %}
+
 Ele caminhou até a segunda saída. Passou pela janela aberta. Ouviu um rádio tocando em algum apartamento. Depois, uma mulher começou a cantar junto com a música, desafinada e muito feliz.
 
 Ele continuou andando.
@@ -1258,6 +1293,8 @@ Ele encontrava uma falha. Eu percebia uma diferença. Ele tentava atravessar. Eu
 
 Certa vez, tentamos voltar a uma rua que tinha se repetido. Passamos uma tarde inteira procurando a entrada. Encontramos a praça, mas ela não se repetiu. Encontramos a rua, mas ela terminava num muro. Voltamos no dia seguinte e não encontramos nada.
 
+{% include caderno/rabisco.html nome="escada" %}
+
 Outra vez, ele me ligou de um lugar que eu reconheci imediatamente, embora nunca tivesse estado lá. Eu sabia que havia uma escada atrás da porta vermelha. Ele disse que não havia escada nenhuma. Pedi que abrisse a porta de novo. Quando abriu, encontrou uma escada estreita, com degraus de pedra e uma luz acesa no andar de baixo.
 
 Ele desceu.
@@ -1296,6 +1333,8 @@ Estava indo para uma reunião importante, numa cidade em que nunca tinha trabalh
 
 Mesmo assim, chegou a uma estação que não reconhecia.
 
+{% include caderno/rabisco.html nome="placa" %}
+
 O painel mostrava o nome de uma estação que ficava do outro lado da cidade. As placas indicavam duas direções diferentes para o mesmo destino. Quando tentou voltar, encontrou a mesma plataforma.
 
 Ele pensou em me ligar.
@@ -1317,6 +1356,8 @@ Pela primeira vez, não fez a piada para mim.
 Não tentou descobrir o que aquilo significava. Não ficou esperando que alguma coisa ruim acontecesse para confirmar a teoria. Apenas olhou para as placas e percebeu que, no vidro da plataforma, o reflexo de uma delas estava invertido.
 
 Seguiu o reflexo.
+
+{% include caderno/rabisco.html nome="guarda-chuva" %}
 
 A saída levava a uma rua comum, com carros, pessoas atravessando fora da faixa e um homem tentando vender guarda-chuvas numa tarde sem chuva.
 
@@ -1404,6 +1445,8 @@ Estávamos encostados numa coluna, perto da plataforma. Ele tinha olhado o paine
 
 A conversa tinha passado por trabalho, amigos em comum, uma série que ele estava assistindo e uma história absurda sobre o vizinho de cima.
 
+{% include caderno/rabisco.html nome="chave" %}
+
 Então ele mencionou que estava procurando apartamento.
 
 "Para você?", perguntei.
@@ -1423,6 +1466,8 @@ Eu olhei para ele.
 Não foi a varanda que me fez lembrar.
 
 Foi a mesa.
+
+{% include caderno/rabisco.html nome="mesa" %}
 
 A mesa que eu tinha imaginado anos antes, numa fotografia de um apartamento que mostrei para ele enquanto dividíamos uma pizza fria. A mesa que não chegou a existir, não porque o apartamento fosse ruim, mas porque ele não conseguia imaginar uma casa compartilhada sem pensar na casa que tinha perdido.
 
@@ -1475,6 +1520,8 @@ Não sei se ele percebeu. Não perguntei.
 Talvez os 100% fossem apenas isso. Um instante em que a gente conseguia viver o que tinha sem passar o tempo inteiro calculando o que poderia ser tirado. Talvez fosse uma coisa que se alcançava e depois se perdia, como tantas outras. Talvez não existisse estado nenhum, só dias em que a gente conseguia respirar sem esperar pelo pior.
 
 O trem finalmente chegou.
+
+{% include caderno/rabisco.html nome="mochila" %}
 
 Ele pegou a mochila e olhou para mim.
 

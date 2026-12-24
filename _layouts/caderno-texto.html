@@ -13,7 +13,7 @@
   </header>
   {% if page.capa %}<img class="capa" src="/caderno/imagens/{{ page.capa }}" alt="{{ page.capa_alt | escape }}">{% endif %}
   <div class="texto" id="texto">
-{{ content | replace: '<p>🔸</p>', '<div class="pausa" role="separator"><span>🔸</span></div>' }}
+{% capture pausa %}<div class="pausa" role="separator"><span>🔸</span>{% if page.separador %}{% capture d %}caderno/{{ page.separador }}.svg{% endcapture %}{% include {{ d }} %}{% endif %}</div>{% endcapture %}{{ content | replace: '<p>🔸</p>', pausa }}
   </div>
   {% if page.desenho %}{% capture d %}caderno/{{ page.desenho }}-fim.svg{% endcapture %}<div class="fecho">{% include {{ d }} %}</div>{% endif %}
 </article>

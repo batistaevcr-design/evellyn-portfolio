@@ -39,21 +39,28 @@ img{max-width:100%;height:auto}
 :is(.rosto,.fecho) .balanco{width:11rem;height:auto;stroke-width:.95}
 
 /* ---------- Índice ---------- */
-.abertura{padding:clamp(1.5rem,5vh,4rem) var(--lado) clamp(4rem,9vw,8rem)}
+/* Topo: folha quadriculada com os rabiscos a caneta. Os tamanhos acompanham a largura da tela. */
+.abertura{position:relative;padding:2.6rem var(--lado) 2.8rem;background:var(--quadriculado)}
 .abertura h1{font-weight:400}
-.impresso{display:block;max-width:12.5ch;font:700 clamp(3.1rem,9.4vw,8.5rem)/.9 var(--titulo);letter-spacing:-.025em}
-.mao{display:block;font-family:var(--mao);color:var(--caneta);line-height:.95;letter-spacing:.005em}
-.abertura .mao{width:fit-content;max-width:26ch;margin:clamp(1.2rem,2vw,1.5rem) 0 0 clamp(0rem,34vw,40rem);font-size:clamp(2.3rem,4.7vw,4rem);transform:rotate(-2.5deg);transform-origin:left}
-.riscado,.rabisco u{text-decoration:none;background:var(--traco) 0 100%/100% .28em no-repeat;padding-bottom:.08em}
-.apresentacao{max-width:35rem;margin:clamp(3rem,7vw,6rem) 0 0 clamp(0rem,34vw,40rem);color:var(--tinta-media)}
-.apresentacao p+p{margin-top:1.05em}
-.apresentacao p:first-child{font-size:1.65rem;line-height:1.4;color:var(--tinta)}
+.impresso{display:block;max-width:9.1em;font:700 min(5.5rem,6.4vw)/.9 var(--titulo);letter-spacing:-.025em}
+.mao{display:block;width:fit-content;margin:.33em 0 0 1.5em;font:400 min(2.7rem,3.15vw)/.95 var(--mao);color:var(--caneta);transform:rotate(-2.5deg);transform-origin:left}
+.sublinhado{background:var(--traco) 0 100%/100% .28em no-repeat;padding-bottom:.08em}
+.rab{display:block;fill:none;stroke:var(--caneta);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.rabs{position:absolute;right:3.5em;top:1.5em;width:27em;height:20em;font-size:min(1rem,1.17vw)}
+.rabs .rab{position:absolute}
+.rabs .lua{width:5em;left:2em;top:1em}
+.rabs .fone{width:5.6em;left:9.5em;top:.2em;transform:rotate(-9deg)}
+.rabs .ingresso{width:9em;right:0;top:1.2em;transform:rotate(9deg)}
+.rabs .fita{width:8.5em;left:.2em;top:9.4em;transform:rotate(-7deg)}
+.rabs .camera{width:7em;left:10.2em;top:7.6em;transform:rotate(6deg)}
+.rabs .livro{width:8.5em;right:0;top:9.2em;transform:rotate(4deg)}
+.apresentacao{display:grid;grid-template-columns:1fr 1.25fr;gap:.7rem 4rem;margin-top:2.6rem;font-size:1.13rem;line-height:1.5;color:var(--tinta-media)}
+.apresentacao p:first-child{grid-row:1/4;font-size:1.6rem;line-height:1.4;color:var(--tinta)}
 
-/* A lista fica em outra folha, separada por um picote de ingresso */
-.arquivo{position:relative;background:var(--quadriculado);padding:clamp(3rem,6vw,5.5rem) 0 clamp(3rem,6vw,5rem)}
-.arquivo::before,.arquivo::after{content:"";position:absolute;left:0;right:0;height:10px;background:radial-gradient(circle at 11px 5px,var(--fundo) 4.5px,transparent 5px) 0 0/22px 10px repeat-x}
-.arquivo::before{top:-5px}.arquivo::after{display:none}
-.arquivo a{display:grid;grid-template-columns:6.75rem minmax(0,1fr) 9.5rem;gap:clamp(1.5rem,4vw,4rem);align-items:start;padding:clamp(1.75rem,3.5vw,3rem) var(--lado);text-decoration:none}
+.arquivo{position:relative;padding:2.5rem 0}
+.arquivo::before,.texto::before{content:"";position:absolute;left:0;right:0;top:-5px;height:10px;background:radial-gradient(circle at 11px 5px,var(--furo) 4.5px,transparent 5px) 0 0/22px 10px repeat-x}
+.arquivo::before{--furo:var(--fundo)}
+.arquivo a{display:grid;grid-template-columns:6.75rem minmax(0,1fr) 9.5rem;gap:clamp(1.5rem,4vw,4rem);align-items:start;padding:1.75rem var(--lado);text-decoration:none}
 .entrada{display:block}
 .titulo{font:700 clamp(2.5rem,5.8vw,5.25rem)/.95 var(--titulo);letter-spacing:-.02em;background:var(--traco) 0 100%/0 .18em no-repeat;padding-bottom:.08em;transition:background-size .45s ease}
 .arquivo a:hover .titulo,.arquivo a:focus-visible .titulo{background-size:100% .18em}
@@ -63,7 +70,7 @@ img{max-width:100%;height:auto}
 
 /* ---------- Leitura ---------- */
 article,.trilha,.vizinhos{max-width:calc(37rem + 2*var(--lado));margin-inline:auto;padding-inline:var(--lado)}
-.rosto{padding:clamp(2rem,7vh,5rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.rosto{padding:2.6rem 0}
 .rosto h1{margin-top:2.25rem;font:700 clamp(3.2rem,8.5vw,6rem)/.92 var(--titulo);letter-spacing:-.025em;text-wrap:balance}
 @media(min-width:900px){.rosto h1{margin-right:-9rem}}
 .subtitulo{margin-top:1.5rem;font-size:1.45rem;font-style:italic;line-height:1.4;color:var(--tinta-media)}
@@ -72,6 +79,14 @@ article,.trilha,.vizinhos{max-width:calc(37rem + 2*var(--lado));margin-inline:au
 .marcapagina a{display:inline-block;padding:.5rem 0;text-underline-offset:.3em}
 .capa{display:block;width:100%;margin-bottom:3.5rem}
 
+/* A folha do texto fica sobre o quadriculado, com os rabiscos nas margens */
+.leitura{background:var(--quadriculado)}
+.leitura .topo,.leitura .rodape{background:var(--fundo)}
+.texto{--furo:#F0EFFE;position:relative;margin-inline:-4rem;padding:4rem;background:var(--fundo);box-shadow:0 0 0 1px rgba(107,63,160,.12),0 24px 50px -30px rgba(107,63,160,.4)}
+.texto .nota{position:absolute;width:8rem;margin:0}
+.nota .rab{width:100%}
+.nota:nth-of-type(odd){right:-11.5rem;transform:rotate(7deg)}
+.nota:nth-of-type(even){left:-11.5rem;transform:rotate(-6deg)}
 .texto>*+*{margin-top:1.05em}
 .texto h2{margin-top:2.2em;font:600 2.1rem/1.15 var(--titulo)}
 .texto a{color:var(--azul);text-underline-offset:.2em;text-decoration-thickness:1px}
@@ -86,13 +101,16 @@ article,.trilha,.vizinhos{max-width:calc(37rem + 2*var(--lado));margin-inline:au
 .texto .rabisco{width:fit-content;max-width:100%;margin-block:2.6rem;font:400 min(7vw,2.7rem)/1.05 var(--mao);color:var(--caneta);transform:rotate(-2deg);transform-origin:left}
 .texto .rabisco:nth-of-type(even){margin-left:auto;transform:rotate(1.5deg);transform-origin:right}
 .rabisco em{font-style:normal}
+.riscado em{margin-inline:-.15em;padding-inline:.15em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 12' preserveAspectRatio='none'%3E%3Cpath d='M1 7C40 3 90 9 150 5S250 9 299 4' fill='none' stroke='%236B3FA0' stroke-width='1.3' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 58%/100% .32em no-repeat}
 @media(min-width:900px){
-  .texto .rabisco:nth-of-type(odd){margin-left:-4.5rem}
-  .texto .rabisco:nth-of-type(even){margin-right:-6rem}
+  .texto .rabisco:nth-of-type(odd){margin-left:-6.5rem}
+  .texto .rabisco:nth-of-type(even){margin-right:-7rem}
 }
 
 .pausa{height:3.5rem;display:grid;place-items:center}
 .texto>.pausa,.texto>.pausa+*{margin-top:1.6rem}
+.pausa:has(.mini) span{position:absolute;clip-path:inset(50%)}
+.mini{width:2.1rem;fill:none;stroke:var(--caneta);stroke-width:1.7;stroke-linecap:round}
 .pausa span{width:.62rem;height:.62rem;background:#D9893F;transform:rotate(45deg);font-size:0}
 
 .fecho{margin-top:3.5rem}
@@ -105,7 +123,7 @@ article,.trilha,.vizinhos{max-width:calc(37rem + 2*var(--lado));margin-inline:au
 .player{--torto:-.8deg;display:flex;flex-direction:column;max-width:24rem;font-family:var(--apoio);text-decoration:none}
 .player:nth-child(even){--torto:.9deg}
 .player img{display:block;width:88%;margin:0 auto .9rem;aspect-ratio:1;object-fit:cover}
-.painel{position:relative;display:block;padding:1.3rem 1.5rem 1.4rem;background:var(--quadriculado);color:var(--caneta);font-family:var(--mao);text-align:center;line-height:1;transform:rotate(var(--torto))}
+.painel{position:relative;display:block;padding:1.3rem 1.5rem 1.4rem;background:var(--fundo);color:var(--caneta);font-family:var(--mao);text-align:center;line-height:1;transform:rotate(var(--torto))}
 .painel,.painel::after{border:2px solid var(--caneta);border-radius:2.2rem 1.5rem 2.6rem 1.7rem/1.6rem 2.5rem 1.5rem 2.3rem}
 .painel::after{content:"";position:absolute;inset:-4px -3px -3px -5px;border-width:1px;border-radius:1.6rem 2.4rem 1.8rem 2.5rem/2.3rem 1.6rem 2.4rem 1.5rem;opacity:.55;transform:rotate(.5deg);pointer-events:none}
 .painel strong{display:block;padding-inline:2rem;font-size:2.2rem;font-weight:400}
@@ -126,15 +144,28 @@ article,.trilha,.vizinhos{max-width:calc(37rem + 2*var(--lado));margin-inline:au
 .vizinhos span{display:block;margin-bottom:.35rem;font:400 .95rem var(--apoio);color:var(--cinza)}
 .vizinhos .prox{text-align:right}
 
+@media(max-width:1180px){
+  .texto{margin-inline:calc(var(--lado)*-1);padding:2.6rem var(--lado)}
+  .texto .nota{position:static;width:5.2rem;margin-top:1.8rem}
+  .nota:nth-of-type(odd){margin-left:auto}
+}
+@media(max-width:900px){
+  .impresso{font-size:clamp(3.1rem,8.6vw,4.6rem)}
+  .mao{margin:.35em 0 0 .15em;font-size:clamp(2.2rem,5vw,2.7rem)}
+  .rabs{position:static;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 1.2rem;width:auto;height:auto;margin-top:1.8rem;font-size:1rem}
+  .rabs .rab{position:static;width:auto;height:3.6rem}
+  .apresentacao{display:block;margin-top:2rem}
+  .apresentacao p+p{margin-top:.9rem}
+  .apresentacao p:first-child{font-size:1.4rem}
+}
 @media(max-width:760px){
   body{font-size:1.22rem}
   .arquivo a{grid-template-columns:3.5rem minmax(0,1fr);gap:0 1.25rem}
   .arquivo .desenho{width:3.25rem;height:3.25rem;stroke-width:2}
   .arquivo .balanco{width:4rem;height:auto;margin-left:-.35rem;stroke-width:1.2}
   .arquivo .ficha{grid-column:2;display:flex}
-  .apresentacao p:first-child{font-size:1.45rem}
-  .abertura .mao{margin-left:.25rem;max-width:20ch}
-  .apresentacao{margin-left:0}
+  .texto .rabisco{font-size:7.1vw;line-height:1.15}
+  .riscado em{background-size:100% .2em}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-@media print{body,.arquivo{background:#fff;color:#000}.topo,.rodape,.vizinhos,.marcapagina{display:none}}
+@media print{body,.arquivo{background:#fff;color:#000}.topo,.rodape,.vizinhos,.marcapagina,.nota{display:none}}

@@ -21,13 +21,17 @@ Eu queria muito que você tivesse conhecido a casa onde moro agora. Não porque 
 
 Acho que você teria gostado daqui.
 
+{% include caderno/rabisco.html nome="mapa" %}
+
 Lembra de quando a gente imaginava para onde iria quando pudesse escolher? Inventávamos lugares, desenhávamos mapas e tínhamos certeza de que, em algum momento, encontraríamos uma casa onde ninguém precisaria sentir medo. Você sempre teve essa mania de acreditar que era possível encontrar uma saída para tudo. Eu gostava disso em você, embora hoje saiba que algumas coisas não se resolvem simplesmente indo embora.
 
-> *<u>Before I learned civility</u>*
-> *<u>I used to scream ferociously</u>*
-{: .rabisco}
+> *Before I learned civility*
+> *I used to scream ferociously*
+{: .rabisco .riscado}
 
 Mas eu fui. Nós fomos.
+
+{% include caderno/rabisco.html nome="caixa" %}
 
 Demorei um pouco para entender que sair de uma casa não significava necessariamente deixá-la para trás. Algumas coisas vieram comigo. Não couberam nas caixas da mudança, não apareceram na lista de objetos que precisavam ser transportados, mas estavam lá. Às vezes, ainda estão.
 
@@ -39,7 +43,9 @@ Acho que ele acreditava que eu não percebia.
 
 > *And I've been meaning to tell you*
 > *I think your house is haunted*
-{: .rabisco}
+{: .rabisco .riscado}
+
+{% include caderno/rabisco.html nome="fantasma" %}
 
 No começo, tentei não olhar muito. Não queria que se sentisse observado, nem que pensasse que eu estava procurando alguma coisa. Mas os fantasmas têm dessas coisas. Mesmo quando ninguém fala sobre eles, acabam encontrando um jeito de participar das conversas. Às vezes aparecem no meio de um jantar, outras vezes fazem barulho enquanto a gente tenta assistir a alguma coisa na televisão. Há dias em que parecem dormir. Em outros, fazem questão de lembrar que continuam ali.
 
@@ -49,13 +55,19 @@ Pelo barulho, pela bagunça, pelos dias ruins, pelas coisas que diz sem pensar. 
 
 > *Desculpa por eu sempre ser assim*
 > *Terceirizando a minha dor*
-{: .rabisco}
+{: .rabisco .riscado}
 
 Eu queria te contar que não tenho muita vontade de ir embora.
 
+{% include caderno/rabisco.html nome="chave" %}
+
 Não sei se você entenderia. Você, que passou tanto tempo procurando um lugar para onde pudéssemos fugir, talvez achasse estranho me ver entrando voluntariamente em uma casa assim. Mas eu cresci, pequena. Aprendi que nem todo lugar precisa ser livre de fantasmas para que a gente consiga descansar. E, principalmente, aprendi que não é nossa responsabilidade expulsar todos eles para merecer companhia.
 
+{% include caderno/rabisco.html nome="porta" %}
+
 Outro dia, ele me mostrou um cômodo que costumava manter fechado. Não havia nada de extraordinário lá dentro. Algumas caixas, objetos antigos, coisas que provavelmente deveriam ter sido jogadas fora há muito tempo. Ele ficou me observando enquanto eu olhava tudo, esperando alguma reação que não veio.
+
+{% include caderno/rabisco.html nome="luminaria" %}
 
 Eu não sabia muito bem o que dizer. Então perguntei se ele ainda usava aquela luminária, porque achei bonita.
 
@@ -67,7 +79,7 @@ Foi uma risada pequena, dessas que parecem pedir licença antes de acontecer. E 
 > *São meus esses fantasmas*
 > *Por onde quer que eu vá*
 > *Comigo sempre vou levar*
-{: .rabisco}
+{: .rabisco .riscado}
 
 Não quero dizer que tudo ficou mais fácil depois disso. Não ficou. Existem noites em que os fantasmas fazem mais barulho, dias em que ele parece distante e momentos em que eu também tenho vontade de fechar algumas portas. Não sou imune a essas coisas. Tenho minhas próprias assombrações, embora algumas tenham aprendido a se comportar melhor depois de tantos anos.
 
@@ -85,7 +97,9 @@ Eu não vim procurar uma casa perfeita. Já passei tempo demais procurando uma.
 
 > *Essa casa eu tenho que arrumar*
 > *Pra poder receber você*
-{: .rabisco}
+{: .rabisco .riscado}
+
+{% include caderno/rabisco.html nome="janela" %}
 
 E talvez seja justamente isso que eu gostaria que ele entendesse: não precisa arrumar tudo para que eu queira entrar. Mas posso entender a vontade de cuidar da própria casa, de abrir as janelas, de encontrar um lugar para as coisas que ficaram espalhadas pelo caminho. Não quero fazer isso por ele. Quero que ele saiba que pode fazer por si mesmo, sem precisar se esconder enquanto tenta.
 
